@@ -1,0 +1,25 @@
+.divider {
+    display: flex;
+    flex-direction: row;
+    width: '100%';
+    justify-content: center;
+    align-items: center;
+}
+
+.divider hr {
+    width: 30%;
+    margin: 10%; 
+    border-top: 4px solid tan;
+    border-radius: 2px;
+}
+
+.divider > .main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: tan;
+    min-width: 200px;
+    align-items: center;
+    padding: 5px;
+    border-radius: 10px;
+}

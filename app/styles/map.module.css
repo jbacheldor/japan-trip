@@ -1,0 +1,94 @@
+.prefectureBox {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.closeButton {
+    display: flex;
+    justify-self: flex-end;
+    padding: 0px;
+    cursor: pointer;
+}
+
+.boxybox {
+    position: absolute;
+    padding: 10px;
+    top: 20px;
+    left: 20px;
+    border-radius: 20px;
+    background-color: #99d98c;
+    min-width: 300px;
+    min-height: 200px;
+    z-index: 2;
+}
+
+.svgs {
+    position: fixed;
+}
+
+.svgs path {
+    fill-rule: "nonzero";
+    fill: "#C59A58"; 
+    stroke: "black";
+    strokeWidth:"0.2" 
+}
+
+.hokkadio path {
+    fill: #d9ed92
+}
+
+.tohoku path {
+    fill: #b5e48c
+}
+
+.kanto path {
+    fill: #99d98c
+}
+
+.chubu path {
+    fill: #76c893
+}
+
+.kinki path {
+    fill: #52b69a
+}
+
+.chugoku path {
+    fill: #34a0a4
+}
+
+.shikoku path {
+    fill: #168aad
+}
+
+.kyushu path {
+    fill: #1a759f
+}
+
+
+
+
+.s {
+    fill: #C59A58;
+}
+.s:hover {
+    color: 'orange';
+    cursor: pointer;
+}
+
+.svgs path:hover {
+    fill: 'orange';
+    transition: '0.6s';
+    cursor: pointer;
+    filter: saturate(0.5);
+} 
+ /* svg path:hover {
+    fill: 'orange';
+    transition: '0.6s';
+    cursor: pointer;
+    stroke: 'green';
+}  */
