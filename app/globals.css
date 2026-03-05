@@ -27,10 +27,56 @@ body {
 
 #title {
   display: flex;
-  justify-content: center;
-  align-items: center;
+  justify-content: space-around;
+  align-items: end;
+  z-index: 2;
+  position: relative;
+  /* animation: bouncex 3s;
+  animation-iteration-count: 1;
+  position: absolute; */
 }
 
-#title h2 {
-  
+#title::after {
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  z-index: 2;
+  position: relative;
 }
+
+/* @keyframes bouncex {
+  0% {
+    transform: translateY(-50%);
+    animation-timing-function: ease-in;
+  }
+
+  20% {
+    transform: translateY(50%);
+    animation-timing-function: ease-in;
+  }
+
+  40% {
+    transform: translateY(0%);
+    animation-timing-function: ease-in;
+  }
+
+  60% {
+    transform: translateY(20%);
+    animation-timing-function: ease-in;
+  }
+
+  70% {
+    transform: translateY(50%);
+    animation-timing-function: ease-in;
+  }
+
+  80% {
+    transform: translateY(30%);
+    animation-timing-function: ease-in;
+  }
+
+  100% {
+    transform: translateY(50%);
+    animation-timing-function: ease-in;
+  }
+} */
